@@ -1,9 +1,7 @@
-import React from "react";
-
 const NewUserPage = () => {
   return (
     <div>
-      <h1>New User</h1>
+      <button className="btn btn-primary">New User</button>
     </div>
   );
 };
